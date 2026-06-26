@@ -6,6 +6,46 @@ document.addEventListener('DOMContentLoaded', () => {
     const preloader = document.getElementById('preloader');
     const heroContent = document.querySelector('.hero-content');
     
+    // Character Reveal Animation Setup (Canva style)
+    const splitTextIntoSpans = (selector, baseDelay = 0) => {
+        const elements = document.querySelectorAll(selector);
+        elements.forEach(element => {
+            const text = element.textContent.trim();
+            element.innerHTML = '';
+            
+            // Create letters array
+            const letters = [...text];
+            
+            // Create indices array and shuffle it to randomize the entrance sequence
+            const indices = Array.from({ length: letters.length }, (_, i) => i);
+            for (let i = indices.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [indices[i], indices[j]] = [indices[j], indices[i]];
+            }
+            
+            letters.forEach((char, index) => {
+                const span = document.createElement('span');
+                if (char === ' ') {
+                    span.innerHTML = '&nbsp;';
+                } else {
+                    span.textContent = char;
+                }
+                span.classList.add('reveal-letter');
+                
+                // Assign a randomized delay based on the shuffled index
+                const shuffledPosition = indices.indexOf(index);
+                const delay = baseDelay + (shuffledPosition * 0.045); // 45ms stagger per letter
+                span.style.animationDelay = `${delay}s`;
+                
+                element.appendChild(span);
+            });
+        });
+    };
+
+    // Split hero titles immediately
+    splitTextIntoSpans('.glow-white', 0.35);    // Starts at 0.35s after loaded class is added
+    splitTextIntoSpans('.glow-purple', 0.55);   // Starts at 0.55s after loaded class is added
+    
     function hidePreloader() {
         if (preloader && !preloader.classList.contains('fade-out')) {
             preloader.classList.add('fade-out');
