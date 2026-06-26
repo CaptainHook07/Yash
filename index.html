@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Best Practices -->
+    <title>Yaswanth Kumar Paturu | Video Editor & Content Creator Portfolio</title>
+    <meta name="description" content="Portfolio of Yaswanth Kumar Paturu, a professional Video Editor and Content Creator specializing in engaging video editing, motion graphics, and high-retention content.">
+    <meta name="keywords" content="Yaswanth Kumar Paturu, Yaswanth Kumar, Video Editor, Content Creator, Motion Graphics, Colorist, Premiere Pro, After Effects, DaVinci Resolve, Portfolio">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Premium Backdrop Grid Glow (CSS animated blobs) -->
+    <div class="backdrop-glow">
+        <div class="glow-blob blob-1"></div>
+        <div class="glow-blob blob-2"></div>
+        <div class="glow-blob blob-3"></div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="navbar-header" id="main-header">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" id="brand-logo" aria-label="Yaswanth Kumar Portfolio Home">
+                <span class="logo-accent">&lt;</span>YK<span class="logo-accent">/&gt;</span>
+            </a>
+            
+            <!-- Mobile Menu Toggle Button -->
+            <button class="mobile-menu-toggle" id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu" id="navigation-menu">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link" id="nav-link-about">About</a></li>
+                    <li><a href="#" class="nav-link modal-trigger" data-modal="modal-projects" id="nav-link-projects">Projects</a></li>
+                    <li><a href="#" class="nav-link modal-trigger" data-modal="modal-experience" id="nav-link-experience">Experience</a></li>
+                    <li><a href="#" class="nav-link modal-trigger" data-modal="modal-contact" id="nav-link-contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Theme Toggle Component -->
+            <div class="theme-toggle-wrapper">
+                <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle Light/Dark Theme">
+                    <span class="toggle-circle">
+                        <!-- Sun Icon (Light Theme) -->
+                        <svg class="theme-icon sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                            <line x1="1" y1="12" x2="3" y2="12"></line>
+                            <line x1="21" y1="12" x2="23" y2="12"></line>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                        </svg>
+                        <!-- Moon Icon (Dark Theme) -->
+                        <svg class="theme-icon moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section hero-centered" id="hero">
+            <div class="hero-container">
+                <div class="hero-content scroll-reveal">
+                    <span class="hero-subtitle">Video Editor / Content Creator</span>
+                    <h1 class="hero-title glow-white">YASWANTH KUMAR</h1>
+                    <h1 class="hero-title-sub glow-purple">PATURU</h1>
+                    <p class="hero-bio">
+                        I create engaging videos for YouTube, Instagram, brands, and commercial projects. From fast-paced edits to cinematic storytelling, I focus on delivering content that captures attention and leaves a lasting impact.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#" class="btn btn-primary modal-trigger" data-modal="modal-projects" id="hero-btn-work">View My Work</a>
+                        <a href="#" class="btn btn-secondary modal-trigger" data-modal="modal-contact" id="hero-btn-contact">Let's Collaborate</a>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="#about" class="scroll-down-indicator" aria-label="Scroll down to About section">
+                <span class="mouse-icon">
+                    <span class="mouse-wheel"></span>
+                </span>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+            <div class="section-container">
+                <div class="section-header scroll-reveal">
+                    <h2 class="about-section-title">ABOUT ME</h2>
+                </div>
+
+                <div class="about-content scroll-reveal">
+                    <p class="about-paragraph-large">
+                        Creative and detail-oriented Video Editor with 1+ year of freelancing experience and 6 months of professional YouTube editing experience.
+                    </p>
+                    <p class="about-paragraph-secondary">
+                        Skilled in Premiere Pro, After Effects, and DaVinci Resolve, with a growing focus on motion graphics and engaging visual storytelling.
+                    </p>
+                    
+                    <div class="about-columns">
+                        <!-- Tools Column -->
+                        <div class="about-col">
+                            <h3 class="col-heading">TOOLS</h3>
+                            <ul class="tools-list">
+                                <li>
+                                    <span class="brand-icon icon-pr">Pr</span>
+                                    <span class="tool-name">Adobe Premiere Pro</span>
+                                </li>
+                                <li>
+                                    <span class="brand-icon icon-ae">Ae</span>
+                                    <span class="tool-name">Adobe After Effects</span>
+                                </li>
+                                <li>
+                                    <span class="brand-icon icon-dr">
+                                        <svg viewBox="0 0 24 24" class="dr-svg" fill="none" stroke="none">
+                                            <!-- Dynamic 3-petal design matching Davinci Resolve -->
+                                            <circle cx="12" cy="8.5" r="4.5" fill="#ef4444"/>
+                                            <circle cx="8" cy="15" r="4.5" fill="#3b82f6"/>
+                                            <circle cx="16" cy="15" r="4.5" fill="#f59e0b"/>
+                                            <circle cx="12" cy="12.8" r="2" fill="#fff"/>
+                                        </svg>
+                                    </span>
+                                    <span class="tool-name">DaVinci Resolve</span>
+                                </li>
+                                <li>
+                                    <span class="brand-icon icon-ps">Ps</span>
+                                    <span class="tool-name">Adobe Photoshop</span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Skills Column -->
+                        <div class="about-col">
+                            <h3 class="col-heading">SKILLS</h3>
+                            <ul class="skills-list-bullets">
+                                <li>Video Editing</li>
+                                <li>Motion Graphics</li>
+                                <li>Color Correction</li>
+                                <li>Sound Sync &amp; Audio Cleanup</li>
+                                <li>YouTube Content Editing</li>
+                            </ul>
+                        </div>
+
+                        <!-- Education & Languages Column -->
+                        <div class="about-col">
+                            <h3 class="col-heading">EDUCATION &amp; INFO</h3>
+                            <div class="about-info-item">
+                                <span class="info-label">Education</span>
+                                <span class="info-val">B.Tech in CSE(AI&amp;ML)</span>
+                                <span class="info-meta">2021 - 2025</span>
+                            </div>
+                            <div class="about-info-item" style="margin-top: 1.5rem;">
+                                <span class="info-label">Languages</span>
+                                <ul class="skills-list-bullets" style="margin-top: 0.5rem;">
+                                    <li>Telugu</li>
+                                    <li>English</li>
+                                    <li>Hindi</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ======== MODAL: PROJECTS ======== -->
+    <div class="modal-overlay" id="modal-projects" role="dialog" aria-modal="true" aria-label="Projects">
+        <div class="modal-box">
+            <button class="modal-close" aria-label="Close modal" data-close="modal-projects">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="22" height="22">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <div class="modal-content">
+                <div class="section-header">
+                    <span class="section-badge">Selected Work</span>
+                    <h2 class="section-title">Video Projects &amp; Edits</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card" id="project-aether">
+                        <div class="project-image-container">
+                            <img src="images/dashboard.png" alt="Sleek cinematic video editing workspace mockup with timelines" class="project-image">
+                            <div class="project-overlay">
+                                <a href="#" class="project-link-icon" aria-label="View video project" target="_blank" rel="noopener noreferrer">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24">
+                                        <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-category">Cinematic Film &amp; Vlog</span>
+                            <h3 class="project-title">Travel &amp; Lifestyle Showcase</h3>
+                            <p class="project-desc">High-energy travel edits combining dynamic speed ramping, custom soundscapes, and color grading in DaVinci Resolve.</p>
+                            <div class="project-tags">
+                                <span>DaVinci Resolve</span>
+                                <span>Color Grading</span>
+                                <span>Sound Design</span>
+                                <span>Speed Ramping</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="project-card" id="project-vespera">
+                        <div class="project-image-container">
+                            <img src="images/ecommerce.png" alt="Commercial video advertising project timeline mockup" class="project-image">
+                            <div class="project-overlay">
+                                <a href="#" class="project-link-icon" aria-label="View commercial project" target="_blank" rel="noopener noreferrer">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24">
+                                        <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-category">Commercial &amp; Promos</span>
+                            <h3 class="project-title">Brand Campaign Promo</h3>
+                            <p class="project-desc">Sleek, high-converting social media promotional videos for agencies and startups, utilizing motion graphics and professional pacing.</p>
+                            <div class="project-tags">
+                                <span>Premiere Pro</span>
+                                <span>After Effects</span>
+                                <span>Motion Graphics</span>
+                                <span>Ad Creatives</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======== MODAL: EXPERIENCE ======== -->
+    <div class="modal-overlay" id="modal-experience" role="dialog" aria-modal="true" aria-label="Experience">
+        <div class="modal-box">
+            <button class="modal-close" aria-label="Close modal" data-close="modal-experience">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="22" height="22">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <div class="modal-content">
+                <div class="section-header">
+                    <span class="section-badge">Timeline</span>
+                    <h2 class="section-title">Milestones &amp; Experience</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <div class="timeline-date">Feb 2026 - Present</div>
+                            <h3 class="timeline-role">Video Editor</h3>
+                            <h4 class="timeline-company">Jayas Adbuth Productions LLP</h4>
+                            <p class="timeline-desc">Collaborating on professional post-production and editing projects to produce high-impact, engaging content.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <div class="timeline-date">Mar 2024 - Feb 2026</div>
+                            <h3 class="timeline-role">Freelance Video Editor</h3>
+                            <h4 class="timeline-company">Self-Employed / Freelance</h4>
+                            <ul class="timeline-bullets">
+                                <li>Edited YouTube videos, reels, and short-form content for multiple clients</li>
+                                <li>Improved video flow, pacing, and viewer engagement</li>
+                                <li>Delivered projects on time while meeting client requirements</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <div class="timeline-date">6 Months (2023)</div>
+                            <h3 class="timeline-role">Video Editor</h3>
+                            <h4 class="timeline-company">YouTube Channel</h4>
+                            <ul class="timeline-bullets">
+                                <li>Edited short-form YouTube videos</li>
+                                <li>Collaborated with content creators to match their style and vision</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======== MODAL: CONTACT ======== -->
+    <div class="modal-overlay" id="modal-contact" role="dialog" aria-modal="true" aria-label="Contact">
+        <div class="modal-box modal-box--narrow">
+            <button class="modal-close" aria-label="Close modal" data-close="modal-contact">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="22" height="22">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <div class="modal-content">
+                <div class="section-header">
+                    <span class="section-badge">Get In Touch</span>
+                    <h2 class="section-title">Let's Create Together</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="contact-info-panel">
+                    <h3 class="contact-info-title">Contact Information</h3>
+                    <p class="contact-info-desc">Have an exciting video project, editing challenge, or want to discuss a potential job opportunity? Drop a message and let's coordinate!</p>
+                    <div class="contact-details-list">
+                        <div class="contact-detail-item">
+                            <div class="detail-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                            </div>
+                            <div class="detail-text">
+                                <span class="detail-label">Email</span>
+                                <a href="mailto:yaswanthkumarpaturu@gmail.com" class="detail-value">yaswanthkumarpaturu@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="detail-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.58 3.47 2 2 0 0 1 3.54 1.25h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.77a16 16 0 0 0 6 6l1.88-1.88a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 15.18z"></path>
+                                </svg>
+                            </div>
+                            <div class="detail-text">
+                                <span class="detail-label">Phone</span>
+                                <a href="tel:+916301155055" class="detail-value">+91 6301155055</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Social Links -->
+                    <div class="social-links">
+                        <a href="#" class="social-icon-btn" id="social-github" aria-label="YouTube Channel">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+                                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon-btn" id="social-linkedin" aria-label="LinkedIn Profile">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon-btn" id="social-instagram" aria-label="Instagram Profile">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <p class="copyright-text">
+                &copy; 2026 Yaswanth Kumar Paturu. Built from scratch with Vanilla HTML, CSS &amp; JavaScript. All Rights Reserved.
+            </p>
+            <a href="#" class="back-to-top" id="scroll-to-top" aria-label="Back to Top">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" width="16" height="16">
+                    <line x1="12" y1="19" x2="12" y2="5"></line>
+                    <polyline points="5 12 12 5 19 12"></polyline>
+                </svg>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
+
