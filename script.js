@@ -1,6 +1,35 @@
 document.addEventListener('DOMContentLoaded', () => {
     
     /* ==========================================
+       PAGE PRELOADER & ENTRANCE ANIMATION
+       ========================================== */
+    const preloader = document.getElementById('preloader');
+    const heroContent = document.querySelector('.hero-content');
+    
+    function hidePreloader() {
+        if (preloader && !preloader.classList.contains('fade-out')) {
+            preloader.classList.add('fade-out');
+            setTimeout(() => {
+                preloader.remove();
+                if (heroContent) {
+                    heroContent.classList.add('loaded');
+                }
+            }, 600); // Match CSS transition duration
+        } else if (heroContent && !heroContent.classList.contains('loaded')) {
+            heroContent.classList.add('loaded');
+        }
+    }
+    
+    // Fallback: hide preloader after 2.5 seconds anyway
+    const fallbackTimeout = setTimeout(hidePreloader, 2500);
+    
+    // Smooth transition when page fully loads
+    window.addEventListener('load', () => {
+        clearTimeout(fallbackTimeout);
+        setTimeout(hidePreloader, 400); // Short delay for visual polish
+    });
+
+    /* ==========================================
        THEME TOGGLE & PERSISTENCE
        ========================================== */
     const themeToggleBtn = document.getElementById('theme-toggle');
